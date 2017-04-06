@@ -3,6 +3,8 @@ Lorsque l'on appuie sur le bouton, l'afficheur 7-segment affiche le chiffre inf√
   
 Code :   
 [Fichier du projet](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/workshops/Segment/Segment.ino)   
+Photo du montage :  
+![](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/wiki/PhotoDecrementMontage.jpg)    
 
 
 
@@ -13,3 +15,5 @@ Lorsque l'on appuie sur le bouton, l'afficheur 7-segment affiche al√©atoirement 
   
 Code :   
 [Fichier du projet](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/workshops/RegistreDecalage/RegistreDecalage.ino)    
+Photo du montage :  
+![](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/wiki/PhotoRandomMontage.jpg)    
