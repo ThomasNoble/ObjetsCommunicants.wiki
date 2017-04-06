@@ -1,0 +1,15 @@
+# Décrémentation   
+Lorsque l'on appuie sur le bouton, l'afficheur 7-segment affiche le chiffre inférieur à celui affiché (si 0 retourne à 9)
+  
+Code :   
+[Fichier du projet](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/workshops/Segment/Segment.ino)   
+
+
+
+  
+# Simulateur de dé   
+Lorsque l'on appuie sur le bouton, l'afficheur 7-segment affiche aléatoirement un des segments
+
+  
+Code :   
+[Fichier du projet](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/workshops/RegistreDecalage/RegistreDecalage.ino)    
