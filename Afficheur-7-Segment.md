@@ -17,5 +17,7 @@ Lorsque l'on appuie sur le bouton, l'afficheur 7-segment affiche aléatoirement 
   
 Code :   
 [Fichier du projet](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/workshops/RegistreDecalage/RegistreDecalage.ino)    
+Plan du montage :  
+![](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/wiki/PlanMontageRandom.PNG) 
 Photo du montage :  
 ![](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/wiki/PhotoRandomMontage.jpg)    
