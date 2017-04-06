@@ -3,8 +3,10 @@ Lorsque l'on appuie sur le bouton, l'afficheur 7-segment affiche le chiffre inf√
   
 Code :   
 [Fichier du projet](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/workshops/Segment/Segment.ino)   
+Plan du montage :  
+![](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/wiki/PlanMontageDecrement.jpg)    
 Photo du montage :  
-![](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/wiki/PhotoDecrementMontage.jpg)    
+![](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/wiki/PhotoDecrementMontage.jpg)      
 
 
 
