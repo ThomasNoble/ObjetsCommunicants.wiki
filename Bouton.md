@@ -7,7 +7,7 @@ Code :
 
 
 # Interruption simple   
-
+Allume la Led
   
 Code :   
 [Fichier du projet](https://github.com/ThomasNoble/ObjetsCommunicants/blob/master/workshops/Interruption/Interruption.ino)   
@@ -19,6 +19,7 @@ Photo du montage :
 
 
 # Interruption multiple   
+Incrémente des variables correspondant au bouton sur lequel l'utilisateur appuie
 
   
 Code :   
